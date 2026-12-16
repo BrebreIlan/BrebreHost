@@ -1,0 +1,16 @@
+{
+  "name": "brebrehost",
+  "version": "1.0.0",
+  "description": "BrebreHost Minecraft Server Manager",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "better-sqlite3": "^12.4.1"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.11.1": true
+  }
+}

@@ -1,0 +1,4 @@
+Get-ChildItem -Path . -Filter server.js -Recurse | Select-Object -ExpandProperty FullName
+
+cd backend
+node server.js

@@ -1,0 +1,29 @@
+# Dépendances
+node_modules/
+
+# Données des serveurs Minecraft
+servers/
+backups/
+world/
+worlds/
+backend/data/
+
+# Fichiers exécutables et archives
+*.jar
+*.exe
+*.bat
+
+# Logs et fichiers temporaires
+logs/
+*.log
+temp/
+tmp/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Fichiers système
+.DS_Store
+Thumbs.db
